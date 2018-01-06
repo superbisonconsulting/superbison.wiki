@@ -1,0 +1,1 @@
+Excel files can be created fully programmatically without installing Excel on a server or workstation where the application runs.
