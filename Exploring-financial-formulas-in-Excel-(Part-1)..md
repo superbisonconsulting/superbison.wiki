@@ -40,8 +40,8 @@ Google Sheets:<br>
 [https://docs.google.com/spreadsheets/d/1ZyyxSYEqTFsgre_cHYnctneHTV3dBCA2VAwlBmpWk-M](https://docs.google.com/spreadsheets/d/1ZyyxSYEqTFsgre_cHYnctneHTV3dBCA2VAwlBmpWk-M)
 
 Excel:<br>
-[Mortgage - invest or pay down.xlsx]
-(https://www.superbison.com/download/Mortgage - invest or pay down.xlsx)
+[Mortgage - invest or pay](https://www.superbison.com/download/Mortgage%20-%20invest%20or%20pay%20down.xlsx
+)
 
 Feel free to copy them and experiment with your own numbers, as this is fun. You only need to change the highlighted area at the top.
 
