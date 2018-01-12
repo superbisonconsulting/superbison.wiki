@@ -47,7 +47,7 @@ Feel free to copy them and experiment with your own numbers, as this is fun. You
 
 What is the discovery?
 
-As it turns out, in a nutshell, the rule is simple: put money where the interest is higher. If the mortgage interest is 3% and investment interest is 4%, within 20  years and 50K investment you will earn 13.7K more than if you pay according to Scenario 2 and 17.6K more then in Scenario 3. With equal interest for mortgage and investment there will be absolutely no difference which way to proceed. 
+As it turns out, in a nutshell, the rule is simple: put money where the interest is higher. If the mortgage interest is 3% and investment interest is 4%, within 20  years and 50K investment you will earn 9,422 more than if you pay according to Scenario 2 and 18,609 more than in Scenario 3. With equal interest for mortgage and investment there will be absolutely no difference which way to proceed. 
 
 
 
