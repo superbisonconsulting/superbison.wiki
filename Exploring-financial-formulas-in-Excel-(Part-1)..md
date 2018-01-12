@@ -2,17 +2,17 @@ Let's take a closer look at the financial formulas that will help us answer a ve
 <br/>
 "Do I better pay down my mortgage or invest?".
 
-Traditionally Excel has been an irreplaceable tool for people that have to work with rows and columns of data and numbers who needed to put some meaning into those numbers and present them something the others. 
+Traditionally Excel has been an irreplaceable tool for people that have to work with rows and columns of data and numbers, and who needed to put some meaning into those numbers or present them in coherent format to the others.
 
-Let's put some meaning into a simple question that has been bugging many hardworking folks, which is:  Do I better pay my mortgage faster or invest the small surplus that I have instead? 
+Let's make an effort with answering a seemingly simple but straightforward question that has been bugging many hardworking folks, which is:  Do I better pay my mortgage faster or invest the small surplus that I have instead? 
 
-If you google that very question, the first thing that will be thrown at you is a bunch of financial calculators, which do some calculational wizardry  and present you with an answer. Now, as a person with some math background and a healthy level of skepticism regarding the financial institutions honesty, I would like to explore some foundations of the financing 101. 
+Naturally you will go and google that very question first, and the first thing that will be thrown at you is a bunch of financial calculators, which do certain calculational wizardry and present you with an answer. Now, as a person with a  math background and a healthy level of skepticism regarding the financial institutions honesty, I would like to explore some foundations of the financing 101. 
 
 As we all have Excel or Google Sheets to our help and a little time for research, first thing we need to do is formulating our question clearly. I will start with my own scenario, which I think is pretty typical. 
 
 ### Problem 1.
 
-Suppose I am taking on a 400K mortgage. That will require a number of years to pay this mortgage in full making a fixed monthly contribution. What I need is a spreadsheet to show me what a monthly payment is going to be based on a number of years I choose for paying my mortgage down. This allows me to figure out a comfortable monthly payment and a mortgage term in years.
+Suppose I am taking on a 400K mortgage. That will require a number of years to pay this mortgage in full by making a fixed monthly contribution. What I need is a spreadsheet to show me what this monthly payment is going to be based on a number of years I choose for paying my mortgage down. This also should allow me to figure out a comfortable monthly payment and a mortgage term in years by playing with input parameters.
 
 ### Problem 2.
 
